@@ -2,6 +2,7 @@
 
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
+import { ArrowUpRight } from 'lucide-react';
 import { PROJECTS_TEXT } from '@/constants/projectsData';
 import { useProjectsSlider } from '@/animations/useProjectsSlider';
 import { staggerContainer as headerContainerVariants, fadeInUp as headerItemVariants, quoteVariants } from '@/animations/variants';
@@ -154,13 +155,32 @@ export default function ProjectsSection() {
         </div>
       </div>
 
-      {/* 3. Quote Penutup */}
+      {/* 3. Link Lihat Proyek Lainnya */}
       <motion.div
         variants={quoteVariants}
         initial="hidden"
         whileInView="show"
         viewport={{ once: false, amount: 0.5 }}
-        className="w-full max-w-7xl mx-auto px-6 sm:px-12 lg:px-20 pt-10 text-center"
+        className="w-full max-w-7xl mx-auto px-6 sm:px-12 lg:px-20 pt-10 flex justify-center"
+      >
+        <a
+          href="https://portfolionagatadarmawan.vercel.app"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="group inline-flex items-center gap-2 px-6 py-3 rounded-none border border-zinc-800 bg-zinc-950 text-xs sm:text-sm font-mono uppercase tracking-wider text-zinc-300 hover:text-white hover:border-white transition-all duration-300 cursor-pointer"
+        >
+          <span>Lihat Proyek Lainnya</span>
+          <ArrowUpRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+        </a>
+      </motion.div>
+
+      {/* 4. Quote Penutup */}
+      <motion.div
+        variants={quoteVariants}
+        initial="hidden"
+        whileInView="show"
+        viewport={{ once: false, amount: 0.5 }}
+        className="w-full max-w-7xl mx-auto px-6 sm:px-12 lg:px-20 pt-8 text-center"
       >
         <p className="text-xs sm:text-sm font-mono text-zinc-500 italic">
           {`"${PROJECTS_TEXT.closingQuote}"`}
