@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 # NAGATA DARMAWAN
 
@@ -79,7 +79,7 @@ Teknologi dan tools yang saya gunakan atau eksplorasi dalam proses belajar dan p
 ### Tools & Environment
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,nginx,postman,vercel,vscode" />
+<img src="https://skillicons.dev/icons?i=git,github,docker,postman,vercel,vscode" />
 </p>
 
 ### Other Technologies
