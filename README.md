@@ -2,7 +2,7 @@
 
 # NAGATA DARMAWAN
 
-### Software Developer · Mahasiswa Teknik Informatika
+### Mahasiswa Teknik Informatika
 
 [![Personal Website](https://img.shields.io/badge/PERSONAL_WEBSITE-Explore-10B981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nagatadarmawan.vercel.app)
 [![Developer Portfolio](https://img.shields.io/badge/DEVELOPER_PORTFOLIO-Explore-334155?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolionagatadarmawan.vercel.app)
